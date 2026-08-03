@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unna | Estratégia, Marketing Digital & Posicionamento</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        unnaCanvas: '#FAFAFC',
+                        unnaSky: '#E6F0FA',
+                        unnaSkyHover: '#D0E8FF',
+                        unnaLavender: '#8B85C1',
+                        unnaLavenderHover: '#7871B3',
+                        unnaGraphite: '#2C2C2E',
+                        unnaMuted: '#6E6E73'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-unnaCanvas text-unnaGraphite font-sans antialiased selection:bg-unnaSky selection:text-unnaGraphite">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-unnaCanvas/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-heading text-2xl font-extrabold tracking-wider text-unnaGraphite">
+                UNNA
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-unnaMuted">
+                <a href="#servicos" class="hover:text-unnaGraphite transition-colors">Serviços</a>
+                <a href="#portfolio" class="hover:text-unnaGraphite transition-colors">Portfólio</a>
+                <a href="#depoimentos" class="hover:text-unnaGraphite transition-colors">Depoimentos</a>
+                <a href="#contato" class="hover:text-unnaGraphite transition-colors">Contato</a>
+            </nav>
+            <div>
+                <a href="#contato" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-medium text-white bg-unnaLavender hover:bg-unnaLavenderHover transition-all shadow-sm">
+                    Falar Conosco
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-36 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+        <!-- Soft Mesh Ambient Gradient -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-br from-unnaSky via-unnaCanvas to-unnaSky/30 rounded-full blur-3xl -z-10 opacity-70"></div>
+
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-unnaSky/80 text-unnaGraphite text-xs md:text-sm font-medium mb-8 border border-unnaSkyHover">
+                <i data-lucide="sparkles" class="w-4 h-4 text-unnaLavender"></i>
+                <span>Digitalização simples, humana e focada em resultados</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-unnaGraphite leading-[1.15] mb-6">
+                Impulsione suas vendas e sua marca no digital <span class="text-unnaLavender">sem complicação</span>.
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-lg sm:text-xl text-unnaMuted max-w-2xl mx-auto mb-10 font-normal leading-relaxed">
+                Ajudamos pequenos e médios negócios a estruturarem sua presença online com estratégias de marketing, branding e inteligência de dados.
+            </p>
+
+            <!-- CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contato" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-white bg-unnaLavender hover:bg-unnaLavenderHover transition-all shadow-md shadow-unnaLavender/20">
+                    <span>Falar com Especialista</span>
+                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+                <a href="#servicos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-unnaGraphite bg-unnaSky hover:bg-unnaSkyHover transition-all">
+                    <span>Conhecer Soluções</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-20 md:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-unnaGraphite mb-4">
+                    Nossos Serviços
+                </h2>
+                <p class="text-unnaMuted text-base sm:text-lg">
+                    Soluções completas em marketing digital para impulsionar seu crescimento no mundo online de forma estruturada.
+                </p>
+            </div>
+
+            <!-- Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="search" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">SEO & SEM</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Otimização para mecanismos de busca e campanhas pagas estratégicas para máxima visibilidade online.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">Social Media</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Gestão completa de redes sociais com conteúdo engajante e estratégias de crescimento orgânico.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="target" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">Publicidade Digital</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Campanhas direcionadas no Google Ads, Facebook e Instagram com foco total em retorno de investimento.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">Analytics & Data</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Análise de dados avançada para otimizar performance e tomar decisões baseadas em métricas reais.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="palette" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">Branding Digital</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Desenvolvimento de identidade visual e posicionamento de marca sólido no ambiente digital.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="p-8 rounded-2xl bg-unnaCanvas border border-gray-100 hover:border-unnaSkyHover hover:shadow-lg hover:shadow-unnaSky/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-unnaSky flex items-center justify-center text-unnaLavender mb-6 group-hover:scale-110 transition-transform">
+                        <i data-lucide="megaphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-unnaGraphite mb-3">Marketing de Conteúdo</h3>
+                    <p class="text-unnaMuted text-sm leading-relaxed mb-6">
+                        Estratégias de conteúdo que educam, engajam e convertem o seu público-alvo em clientes fiéis.
+                    </p>
+                    <a href="#contato" class="inline-flex items-center text-sm font-semibold text-unnaLavender group-hover:translate-x-1 transition-transform">
+                        Saiba mais <i data-lucide="chevron-right" class="w-4 h-4 ml-1"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="#contato" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full text-sm font-semibold text-white bg-unnaLavender hover:bg-unnaLavenderHover transition-all">
+                    <span>Ver Todos os Serviços</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio / Casos de Sucesso Section -->
+    <section id="portfolio" class="py-20 md:py-28 bg-unnaCanvas border-t border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-unnaGraphite mb-4">
+                    Nosso Portfólio
+                </h2>
+                <p class="text-unnaMuted text-base sm:text-lg">
+                    Conheça alguns dos projetos e transformações digitais que ajudamos a construir.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Projeto 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 bg-gradient-to-tr from-unnaSky to-white flex items-center justify-center p-6 border-b border-gray-50 relative overflow-hidden">
+                            <i data-lucide="trending-up" class="w-16 h-16 text-unnaLavender opacity-80 group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-unnaLavender uppercase tracking-wider">Tráfego Pago & Growth</span>
+                            <h3 class="font-heading text-xl font-bold text-unnaGraphite mt-2 mb-3">E-commerce TechStart</h3>
+                            <p class="text-unnaMuted text-sm leading-relaxed mb-4">
+                                Reestruturação de campanhas de tráfego pago e funil de conversão, resultando em um crescimento sustentável das vendas em apenas 90 dias.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-unnaMuted">
+                            <span>Resultado: <strong>+180% em Vendas</strong></span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-unnaLavender"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 bg-gradient-to-tr from-unnaSky via-white to-unnaSky flex items-center justify-center p-6 border-b border-gray-50 relative overflow-hidden">
+                            <i data-lucide="sparkles" class="w-16 h-16 text-unnaLavender opacity-80 group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-unnaLavender uppercase tracking-wider">Branding & Posicionamento</span>
+                            <h3 class="font-heading text-xl font-bold text-unnaGraphite mt-2 mb-3">Clínica Bem-Estar</h3>
+                            <p class="text-unnaMuted text-sm leading-relaxed mb-4">
+                                Redesenho de marca, criação de presença digital humanizada e alinhamento de comunicação para atração de clientes de alto valor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-unnaMuted">
+                            <span>Resultado: <strong>Referência Regional</strong></span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-unnaLavender"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-md transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="h-48 bg-gradient-to-tr from-white to-unnaSky flex items-center justify-center p-6 border-b border-gray-50 relative overflow-hidden">
+                            <i data-lucide="line-chart" class="w-16 h-16 text-unnaLavender opacity-80 group-hover:scale-110 transition-transform"></i>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-unnaLavender uppercase tracking-wider">Business Intelligence</span>
+                            <h3 class="font-heading text-xl font-bold text-unnaGraphite mt-2 mb-3">Dashboards de Desempenho</h3>
+                            <p class="text-unnaMuted text-sm leading-relaxed mb-4">
+                                Implementação de painéis analíticos centralizando dados de marketing e vendas para tomada de decisão em tempo real.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-0">
+                        <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-unnaMuted">
+                            <span>Resultado: <strong>Previsibilidade Total</strong></span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-unnaLavender"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos / Prova Social Section -->
+    <section id="depoimentos" class="py-20 md:py-28 bg-unnaCanvas">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="font-heading text-3xl sm:text-4xl font-bold text-unnaGraphite mb-4">
+                    O Que Nossos Clientes Dizem
+                </h2>
+                <p class="text-unnaMuted text-base sm:text-lg">
+                    Veja como ajudamos empresas a transformarem seus resultados no ambiente digital.
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                
+                <!-- Testimonial 1 -->
+                <div class="p-8 rounded-2xl bg-white border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-unnaGraphite text-sm leading-relaxed mb-6 italic">
+                            "A UNNA transformou completamente nossa presença digital. Em 6 meses, triplicamos nosso alcance e dobramos as vendas online com processos simples de acompanhar."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-unnaSky text-unnaLavender font-bold flex items-center justify-center text-sm">
+                            MS
+                        </div>
+                        <div>
+                            <h4 class="font-heading text-sm font-bold text-unnaGraphite">Maria Silva</h4>
+                            <p class="text-xs text-unnaMuted">CEO, TechStart</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="p-8 rounded-2xl bg-white border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-unnaGraphite text-sm leading-relaxed mb-6 italic">
+                            "Parceria incrível! As campanhas geraram um retorno excelente logo no primeiro trimestre. O acolhimento e a clareza da equipe fazem toda a diferença."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-unnaSky text-unnaLavender font-bold flex items-center justify-center text-sm">
+                            JS
+                        </div>
+                        <div>
+                            <h4 class="font-heading text-sm font-bold text-unnaGraphite">João Santos</h4>
+                            <p class="text-xs text-unnaMuted">Diretor, E-commerce Fashion</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="p-8 rounded-2xl bg-white border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-unnaGraphite text-sm leading-relaxed mb-6 italic">
+                            "O trabalho de branding e posicionamento nos tornou referência no mercado local. A Unna simplifica tudo o que parecia complicado no marketing."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-unnaSky text-unnaLavender font-bold flex items-center justify-center text-sm">
+                            AC
+                        </div>
+                        <div>
+                            <h4 class="font-heading text-sm font-bold text-unnaGraphite">Ana Costa</h4>
+                            <p class="text-xs text-unnaMuted">Fundadora, Clínica Bem-Estar</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Banner +150 Clientes -->
+            <div class="max-w-3xl mx-auto p-8 rounded-2xl bg-gradient-to-r from-unnaSky via-white to-unnaSky border border-unnaSkyHover text-center shadow-sm">
+                <h3 class="font-heading text-2xl font-extrabold text-unnaLavender mb-2">+150 Clientes Satisfeitos</h3>
+                <p class="text-unnaMuted text-sm sm:text-base">Junte-se às empresas que já transformaram seus resultados conosco de forma segura e sustentável.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contato" class="bg-unnaGraphite text-white pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <div class="md:col-span-2">
+                    <span class="font-heading text-2xl font-extrabold tracking-wider text-white mb-4 block">UNNA</span>
+                    <p class="text-gray-400 text-sm max-w-sm leading-relaxed mb-6">
+                        Transformamos empresas no universo digital através de estratégias criativas, acolhedoras e tecnologia de ponta.
+                    </p>
+                    <div class="flex items-center space-x-4 text-gray-400">
+                        <a href="#" class="hover:text-unnaLavender transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="hover:text-unnaLavender transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                        <a href="#" class="hover:text-unnaLavender transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-heading text-sm font-semibold uppercase tracking-wider text-gray-300 mb-4">Serviços</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#servicos" class="hover:text-white transition-colors">SEO & SEM</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Social Media</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Publicidade Digital</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Analytics & Data</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Branding Digital</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading text-sm font-semibold uppercase tracking-wider text-gray-300 mb-4">Contato</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-unnaLavender"></i>
+                            <span>São Paulo, Brasil</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-unnaLavender"></i>
+                            <span>(11) 99999-9999</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-4 h-4 text-unnaLavender"></i>
+                            <span>contato@unna.com.br</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6">
+                        <a href="https://wa.me/5511999999999" target="_blank" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-unnaLavender text-white text-xs font-semibold hover:bg-unnaLavenderHover transition-colors">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i>
+                            <span>Falar no WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500">
+                <p>&copy; 2026 UNNA. Todos os direitos reservados.</p>
+                <p class="mt-2 sm:mt-0">Feito com acolhimento e estratégia em São Paulo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
